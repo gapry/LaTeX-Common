@@ -84,7 +84,7 @@ vim preamble.tex
 ```
 ```latex
 \input{info}
-\input{common/layout}
+\input{common/layout/notes/course}
 \input{common/math}
 \input{common/tikz}
 \input{common/code}
@@ -92,6 +92,10 @@ vim preamble.tex
 \input{common/newcommand}
 \input{common/hyperref}
 ```
+
+For study notes, use one of `common/layout/notes/course`, `common/layout/notes/paper`, or `common/layout/notes/book`.
+
+For slide presentations, use `common/layout/slides/slide`.
 
 #### 4. Main Entry
 ```bash

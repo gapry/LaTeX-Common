@@ -1,0 +1,43 @@
+\ifdefined\commoncontentloaded
+  \expandafter\endinput
+\fi
+\let\commoncontentloaded\relax
+
+\usepackage[dvipsnames]{xcolor}
+\usepackage[most]{tcolorbox}
+\usepackage{etoolbox}
+
+\newcommand{\term}[1]{\textbf{\emph{#1}}}
+\newcommand{\todo}[1]{\textcolor{red}{\textbf{[TODO: #1]}}}
+\newcommand{\note}[1]{\textcolor{blue}{[Note: #1]}}
+
+\newcounter{problem}[subsection]
+\renewcommand{\theproblem}{\thesubsection.\arabic{problem}}
+
+\newcommand{\noteboxtitle}[2]{
+  {\ifdefined\hypersetup\hypersetup{allcolors = white}\fi
+    #1\ifblank{#2}{}{ : #2}}
+}
+
+\tcbset{
+  notebox/.style = {
+    enhanced,
+    breakable,
+    colback = white,
+    colframe = black!55,
+    colbacktitle = black,
+    coltext = black,
+    coltitle = white,
+    fonttitle = \bfseries,
+    before upper = {\ifdefined\hypersetup\hypersetup{allcolors = black}\fi},
+    boxrule = 0.6pt,
+    titlerule = 0pt,
+    arc = 2pt,
+    left = 8pt,
+    right = 8pt,
+    top = 6pt,
+    bottom = 6pt,
+    toptitle = 2pt,
+    bottomtitle = 2pt,
+  },
+}

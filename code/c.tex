@@ -1,0 +1,28 @@
+\lstdefinelanguage{CVSCode}{
+  language = C,
+  deletekeywords = {for, while, if, else, return, switch, case, break, continue, do, goto},
+  morekeywords = [1]{int, char, void, long, short, unsigned, signed, float, double,
+    const, static, struct, sizeof, auto, enum, union, typedef, extern, volatile, register},
+  morekeywords = [2]{for, while, if, else, return, switch, case, default, break,
+    continue, do, goto},
+  morekeywords = [3]{bool, size_t, ssize_t, FILE, int8_t, int16_t, int32_t, int64_t,
+    uint8_t, uint16_t, uint32_t, uint64_t},
+  morekeywords = [4]{main, printf, scanf, fprintf, sprintf, snprintf, malloc, calloc,
+    realloc, free, memcpy, memset, strlen, strcmp, strcpy, fopen, fclose, puts, getchar},
+  morecomment = [l]{//},
+}
+
+\lstdefinestyle{c}{
+  style = common,
+  language = CVSCode,
+  keywordstyle = [1]\color{vskeyword},
+  keywordstyle = [2]\color{vscontrol},
+  keywordstyle = [3]\color{vstype},
+  keywordstyle = [4]\color{vsfunc},
+  directivestyle = \color{vscontrol},
+  style = vsdigits,
+}
+
+\lstnewenvironment{ccodeblock}[1][]
+  {\lstset{style=c, #1}}
+  {}

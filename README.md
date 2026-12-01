@@ -58,7 +58,7 @@ your-notes/
 
 #### 2. Define Metadata
 In your project's `info.tex`, define the following macros. 
-All are required and must be defined **before** `\input{common/info}`.
+All are required and must be defined **before** `\input{common/layout/notes/course}` and `\input{common/document/document}`.
 
 | Macro          | Description                                  | Example                                   |
 |----------------|----------------------------------------------|-------------------------------------------|
@@ -89,8 +89,7 @@ vim preamble.tex
 \input{common/content/content}
 \input{common/tikz/tikz}
 \input{common/code/code}
-\input{common/info}
-\input{common/hyperref}
+\input{common/document/document}
 ```
 
 #### 4. Main Entry

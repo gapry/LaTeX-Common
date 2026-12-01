@@ -9,7 +9,8 @@
 
 \newcommand{\term}[1]{\textbf{\emph{#1}}}
 \newcommand{\todo}[1]{\textcolor{red}{\textbf{[TODO: #1]}}}
-\newcommand{\note}[1]{\textcolor{blue}{[Note: #1]}}
+\newcommand{\contentnote}[1]{\textcolor{blue}{[Note: #1]}}
+\providecommand{\note}[1]{\contentnote{#1}}
 
 \newcounter{problem}[subsection]
 \renewcommand{\theproblem}{\thesubsection.\arabic{problem}}

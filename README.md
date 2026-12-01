@@ -86,7 +86,7 @@ vim preamble.tex
 \input{info}
 \input{common/layout/notes/course}
 \input{common/math}
-\input{common/tikz}
+\input{common/tikz/tikz}
 \input{common/code}
 \input{common/box}
 \input{common/newcommand}

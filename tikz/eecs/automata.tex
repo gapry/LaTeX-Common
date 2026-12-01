@@ -1,22 +1,7 @@
-\usepackage[dvipsnames]{xcolor}
-
-\usepackage{tikz}
-\usepackage{tikz-3dplot}
-
-\usetikzlibrary{arrows.meta}
-\usetikzlibrary{arrows}
 \usetikzlibrary{automata}
-\usetikzlibrary{intersections}
-\usetikzlibrary{patterns}
 \usetikzlibrary{positioning}
 
-\usepackage{pgfplots}
-\pgfplotsset{compat = 1.17}
-\usepackage[most]{tcolorbox}
-
 \tikzset{
-  hl/.style  = {fill=black!25},
-  new/.style = {blue, very thick},
   dfa/.style = {shorten >=1pt, node distance=3.2cm, on grid, auto,
     >=stealth, every state/.style={inner sep=1pt, minimum size=1.5cm}},
 }
@@ -37,4 +22,3 @@
       (2) edge node {\small $b$} (3);
   \end{tikzpicture}%
 }
-

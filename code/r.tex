@@ -1,0 +1,29 @@
+\lstdefinelanguage{RVSC}{
+  alsoletter = {._},
+  morekeywords = [1]{if, else, for, while, repeat, in, next, break, return},
+  morekeywords = [2]{library, require, source, c, list, data.frame, matrix, vector,
+    factor, print, cat, paste, paste0, length, nrow, ncol, sum, mean, seq, rep, apply,
+    sapply, lapply},
+  morekeywords = [3]{function, TRUE, FALSE, NULL, NA, Inf, NaN,
+    NA_integer_, NA_real_, NA_complex_, NA_character_},
+  sensitive = true,
+  morecomment = [l]{\#},
+  morestring = [b]",
+  morestring = [b]',
+  moredelim = [s][\color{vsvar}]{`}{`},
+}
+
+\lstdefinestyle{r}{
+  style = common,
+  language = RVSC,
+  keywordstyle = [1]\color{vscontrol},
+  keywordstyle = [2]\color{vsfunc},
+  keywordstyle = [3]\color{vskeyword},
+  style = vsdigits,
+}
+
+\lstnewenvironment{rcodeblock}[1][]
+  {\lstset{style=r, #1}}
+  {}
+
+\newcommand{\rcodefile}[2][]{\lstinputlisting[style=r, #1]{#2}}

@@ -1,0 +1,33 @@
+\newcommand{\proc}[1]{\textsc{#1}}
+\newcommand{\id}[1]{\textit{#1}}
+\renewcommand{\gets}{\mathrel{=}}
+\newcommand{\Procname}[1]{\noindent#1\par\smallskip\noindent}
+\newcommand{\kw}[1]{\textbf{#1}}
+\newcommand{\For}{\kw{for}\ }
+\newcommand{\To}{\ \kw{to}\ }
+\newcommand{\Downto}{\ \kw{downto}\ }
+\newcommand{\While}{\kw{while}\ }
+\newcommand{\If}{\kw{if}\ }
+\newcommand{\Then}{\ \kw{then}}
+\newcommand{\Else}{\kw{else}\ }
+\newcommand{\Return}{\kw{return}\ }
+\newcommand{\CodeComment}[1]{\textit{// #1}}
+\newcounter{codeline}
+\newcounter{codeindent}
+\newlength{\codeindentwidth}
+\setlength{\codeindentwidth}{1.4em}
+\newcommand{\Do}{\addtocounter{codeindent}{1}}
+\newcommand{\End}{\addtocounter{codeindent}{-1}}
+\newcommand{\li}{%
+  \stepcounter{codeline}%
+  \par\noindent
+  \makebox[2.4em][l]{\small\arabic{codeline}}%
+  \hspace{\value{codeindent}\codeindentwidth}%
+}
+\newenvironment{codebox}{%
+  \setcounter{codeline}{0}%
+  \setcounter{codeindent}{0}%
+  \par\noindent\ignorespaces
+}{%
+  \par
+}

@@ -1,0 +1,57 @@
+\usepackage{xcolor}
+\usepackage{listings}
+
+\definecolor{vsbg}{HTML}{1E1E1E}
+\definecolor{vsfg}{HTML}{D4D4D4}
+\definecolor{vskeyword}{HTML}{569CD6}
+\definecolor{vstype}{HTML}{4EC9B0}
+\definecolor{vscontrol}{HTML}{C586C0}
+\definecolor{vsfunc}{HTML}{DCDCAA}
+\definecolor{vsvar}{HTML}{9CDCFE}
+\definecolor{vsnumber}{HTML}{B5CEA8}
+\definecolor{vsstring}{HTML}{CE9178}
+\definecolor{vscomment}{HTML}{6A9955}
+\definecolor{vslinenum}{HTML}{858585}
+
+\lstdefinestyle{common}{
+  backgroundcolor = \color{vsbg},
+  basicstyle = \ttfamily\small\color{vsfg},
+  commentstyle = \color{vscomment}\itshape,
+  stringstyle = \color{vsstring},
+  numberstyle = \tiny\color{vslinenum},
+  numbers = left,
+  numbersep = 10pt,
+  stepnumber = 1,
+  tabsize = 2,
+  showtabs = false,
+  showspaces = false,
+  showstringspaces = false,
+  breaklines = true,
+  frame = single,
+  rulecolor = \color{vsbg},
+  framesep = 8pt,
+  xleftmargin = 22pt,
+  framexleftmargin = 18pt,
+  aboveskip = 1em,
+  belowskip = 1em,
+  columns = fullflexible,
+  keepspaces = true,
+}
+
+\lstnewenvironment{codeblock}[1][]
+  {\lstset{style=common, #1}}
+  {}
+
+\lstdefinestyle{vsdigits}{
+  literate =
+  {0}{{{\color{vsnumber}0}}}1
+  {1}{{{\color{vsnumber}1}}}1
+  {2}{{{\color{vsnumber}2}}}1
+  {3}{{{\color{vsnumber}3}}}1
+  {4}{{{\color{vsnumber}4}}}1
+  {5}{{{\color{vsnumber}5}}}1
+  {6}{{{\color{vsnumber}6}}}1
+  {7}{{{\color{vsnumber}7}}}1
+  {8}{{{\color{vsnumber}8}}}1
+  {9}{{{\color{vsnumber}9}}}1
+}

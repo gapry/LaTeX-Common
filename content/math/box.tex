@@ -1,31 +1,3 @@
-\newcommand{\noteboxtitle}[2]{
-  {\ifdefined\hypersetup\hypersetup{allcolors = white}\fi
-    #1\ifblank{#2}{}{ : #2}}
-}
-
-\tcbset{
-  notebox/.style = {
-    enhanced,
-    breakable,
-    colback = white,
-    colframe = black!55,
-    colbacktitle = black,
-    coltext = black,
-    coltitle = white,
-    fonttitle = \bfseries,
-    before upper = {\ifdefined\hypersetup\hypersetup{allcolors = black}\fi},
-    boxrule = 0.6pt,
-    titlerule = 0pt,
-    arc = 2pt,
-    left = 8pt,
-    right = 8pt,
-    top = 6pt,
-    bottom = 6pt,
-    toptitle = 2pt,
-    bottomtitle = 2pt,
-  },
-}
-
 \newtcolorbox{definitionbox}[1][]{
   notebox,
   title = {\noteboxtitle{Definition}{#1}},

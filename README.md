@@ -57,7 +57,8 @@ your-notes/
 ```
 
 #### 2. Define Metadata
-In `info.tex`, define the following macros. All are required and must be defined **before** `\input{common/newcommand}`.
+In your project's `info.tex`, define the following macros. 
+All are required and must be defined **before** `\input{common/info}`.
 
 | Macro          | Description                                  | Example                                   |
 |----------------|----------------------------------------------|-------------------------------------------|
@@ -85,17 +86,12 @@ vim preamble.tex
 ```latex
 \input{info}
 \input{common/layout/notes/course}
-\input{common/math}
+\input{common/content/content}
 \input{common/tikz/tikz}
 \input{common/code/code}
-\input{common/box}
-\input{common/newcommand}
+\input{common/info}
 \input{common/hyperref}
 ```
-
-For study notes, use one of `common/layout/notes/course`, `common/layout/notes/paper`, or `common/layout/notes/book`.
-
-For slide presentations, use `common/layout/slides/slide`.
 
 #### 4. Main Entry
 ```bash
